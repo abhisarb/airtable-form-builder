@@ -1,0 +1,68 @@
+.form-viewer {
+    max-width: 700px;
+    margin: 0 auto;
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    padding: 2rem;
+    border: 1px solid #333;
+}
+
+.form-viewer h1 {
+    margin-bottom: 2rem;
+    color: #667eea;
+    text-align: center;
+}
+
+.required {
+    color: #ff6b6b;
+    margin-left: 0.25rem;
+}
+
+.multi-select {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    cursor: pointer;
+}
+
+.checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.attachment-note {
+    padding: 1rem;
+    background-color: #2a2a2a;
+    border-radius: 4px;
+    border: 1px dashed #555;
+}
+
+.attachment-note p {
+    margin: 0.25rem 0;
+    color: #999;
+    font-size: 0.9rem;
+}
+
+.success-message {
+    text-align: center;
+    padding: 4rem 2rem;
+    background-color: #1a1a1a;
+    border-radius: 12px;
+    border: 2px solid #51cf66;
+}
+
+.success-message h1 {
+    color: #51cf66;
+    margin-bottom: 1rem;
+}
+
+.success-message p {
+    color: #999;
+    margin-bottom: 2rem;
+}

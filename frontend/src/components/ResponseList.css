@@ -1,0 +1,81 @@
+.responses-container {
+    margin-top: 2rem;
+}
+
+.responses-stats {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.responses-stats p {
+    margin: 0;
+    font-size: 1.1rem;
+}
+
+.responses-stats strong {
+    color: #667eea;
+}
+
+.responses-table {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #1a1a1a;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+thead {
+    background-color: #2a2a2a;
+}
+
+th {
+    padding: 1rem;
+    text-align: left;
+    font-weight: 600;
+    color: #667eea;
+    border-bottom: 2px solid #333;
+}
+
+td {
+    padding: 1rem;
+    border-bottom: 1px solid #333;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
+
+tbody tr:hover {
+    background-color: #222;
+}
+
+.mono {
+    font-family: 'Courier New', monospace;
+    font-size: 0.9rem;
+}
+
+.status-active {
+    color: #51cf66;
+    font-weight: 500;
+}
+
+.status-deleted {
+    color: #ff6b6b;
+    font-weight: 500;
+}
+
+.preview {
+    color: #999;
+    font-size: 0.9rem;
+    max-width: 400px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
